@@ -46,7 +46,7 @@ ECE Graduate (2026) passionate about Generative AI, Data Analytics and building 
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)]([https://www.linkedin.com/in/dharshan-r](https://www.linkedin.com/in/dharshanr6/)) [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/dhxrshan-r)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dharshanr6/) [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/dhxrshan-r)
 
 ⭐ Thanks for visiting my profile!
 

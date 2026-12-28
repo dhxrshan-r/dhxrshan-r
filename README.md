@@ -28,7 +28,7 @@ ECE Graduate (2026) passionate about Generative AI, Data Analytics and building 
 
 **Tools & Platforms**
 
-![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VS Code](https://skillicons.dev/icons?i=vscode) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Streamlit](https://skillicons.dev/icons?i=streamlit) ![FastAPI](https://skillicons.dev/icons?i=fastapi)
+![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VS Code](https://skillicons.dev/icons?i=vscode) <img src="https://cdn.simpleicons.org/jupyter" height="48" alt="Jupyter" /> ![Streamlit](https://skillicons.dev/icons?i=streamlit) ![FastAPI](https://skillicons.dev/icons?i=fastapi)
 
 </div>
 
